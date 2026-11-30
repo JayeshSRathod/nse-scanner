@@ -1,13 +1,13 @@
 {
-  "run_at": "2026-11-27T04:25:46.371728+00:00",
-  "trade_date": "2026-11-26",
+  "run_at": "2026-11-30T03:39:15.754934+00:00",
+  "trade_date": "2026-11-27",
   "status": "READY",
   "datasets": [
     {
       "dataset": "equity_master",
       "status": "FRESH",
-      "rows": 2636,
-      "source": "corporate_data/raw/equity_master/20261127T042540Z_8158246e28f4.csv",
+      "rows": 2650,
+      "source": "corporate_data/raw/equity_master/20261130T033909Z_ef62be4872f5.csv",
       "error": ""
     },
     {
@@ -22,12 +22,12 @@
       "status": "REUSED_LAST_VALID",
       "rows": 0,
       "source": "",
-      "error": "rejected=11"
+      "error": "rejected=12"
     },
     {
       "dataset": "corporate_actions",
       "status": "FRESH",
-      "rows": 28,
+      "rows": 25,
       "source": "",
       "error": ""
     },
@@ -41,7 +41,7 @@
     {
       "dataset": "surveillance",
       "status": "FRESH",
-      "rows": 3594,
+      "rows": 3599,
       "source": "",
       "error": ""
     },
