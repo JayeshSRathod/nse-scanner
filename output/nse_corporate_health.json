@@ -1,13 +1,13 @@
 {
-  "run_at": "2026-12-03T21:42:39.871607+00:00",
-  "trade_date": "2026-12-02",
+  "run_at": "2026-12-04T11:11:16.014214+00:00",
+  "trade_date": "2026-12-03",
   "status": "READY",
   "datasets": [
     {
       "dataset": "equity_master",
       "status": "FRESH",
       "rows": 2641,
-      "source": "corporate_data/raw/equity_master/20261203T214235Z_3dd29ba7fafb.csv",
+      "source": "corporate_data/raw/equity_master/20261204T111111Z_3dd29ba7fafb.csv",
       "error": ""
     },
     {
@@ -22,14 +22,14 @@
       "status": "REUSED_LAST_VALID",
       "rows": 0,
       "source": "",
-      "error": "403 Client Error: Forbidden for url: https://www.nseindia.in/api/corporate-share-holdings-master?index=equities&from_date=25-11-2026&to_date=02-12-2026"
+      "error": "403 Client Error: Forbidden for url: https://www.nseindia.in/api/corporate-share-holdings-master?index=equities&from_date=26-11-2026&to_date=03-12-2026"
     },
     {
       "dataset": "corporate_actions",
       "status": "REUSED_LAST_VALID",
       "rows": 0,
       "source": "",
-      "error": "403 Client Error: Forbidden for url: https://www.nseindia.in/api/corporates-corporateActions?index=equities&from_date=25-11-2026&to_date=16-12-2026"
+      "error": "403 Client Error: Forbidden for url: https://www.nseindia.in/api/corporates-corporateActions?index=equities&from_date=26-11-2026&to_date=17-12-2026"
     },
     {
       "dataset": "calculated_market_cap",
@@ -41,7 +41,7 @@
     {
       "dataset": "surveillance",
       "status": "FRESH",
-      "rows": 3596,
+      "rows": 3597,
       "source": "",
       "error": ""
     },
