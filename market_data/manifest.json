@@ -1,9 +1,9 @@
 {
   "schema_version":1,
-  "updated_at":"2026-12-17T02:41:13Z",
+  "updated_at":"2026-12-18T01:39:42Z",
   "snapshot_count":420,
-  "oldest_date":"2025-04-29",
-  "newest_date":"2026-12-16",
+  "oldest_date":"2025-04-30",
+  "newest_date":"2026-12-17",
   "columns":[
     "symbol",
     "date",

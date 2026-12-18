@@ -1,13 +1,13 @@
 {
-  "run_at": "2026-12-17T02:41:34.373817+00:00",
-  "trade_date": "2026-12-16",
+  "run_at": "2026-12-18T01:40:04.312020+00:00",
+  "trade_date": "2026-12-17",
   "status": "READY",
   "datasets": [
     {
       "dataset": "equity_master",
       "status": "FRESH",
-      "rows": 2656,
-      "source": "corporate_data/raw/equity_master/20261217T024124Z_af40b0aae130.csv",
+      "rows": 2658,
+      "source": "corporate_data/raw/equity_master/20261218T013954Z_f8eff4d70ec3.csv",
       "error": ""
     },
     {
@@ -41,7 +41,7 @@
     {
       "dataset": "surveillance",
       "status": "FRESH",
-      "rows": 3619,
+      "rows": 3621,
       "source": "",
       "error": ""
     },
