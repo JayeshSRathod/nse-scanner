@@ -640,5 +640,11 @@
   },
   "2026-12-23:lifecycle:6:1:bda8ced2e1318413": {
     "status": "sent"
+  },
+  "2026-12-24:fresh_candidates:3:1:1d84237ad880c583": {
+    "status": "sent"
+  },
+  "2026-12-24:lifecycle:6:1:debfc85e6f2e4362": {
+    "status": "sent"
   }
 }
