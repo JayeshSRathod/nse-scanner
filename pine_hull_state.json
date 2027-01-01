@@ -2473,7 +2473,7 @@
       "trade_id": "PINE-20261230-D50BF986"
     }
   ],
-  "last_run": "2026-12-30",
+  "last_run": "2026-12-31",
   "positions": [
     {
       "daily_hull_bullish": true,
@@ -6953,14 +6953,14 @@
       "htf_state": "BULLISH",
       "htf_weekly_bullish": true,
       "initial_stop": 5067.67,
-      "last_price": 5242.0,
-      "mark_date": "2026-12-30",
-      "prior_hma21": 5341.69,
+      "last_price": 5304.5,
+      "mark_date": "2026-12-31",
+      "prior_hma21": 5339.05,
       "quantity": 11,
       "realised_pnl": 0.0,
       "score": 75.0,
-      "state": "OPEN",
-      "stop": 5067.67,
+      "state": "TRAILING",
+      "stop": 5072.37,
       "symbol": "ALKEM",
       "t1_hit": false,
       "t2_hit": false,
